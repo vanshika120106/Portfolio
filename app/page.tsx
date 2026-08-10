@@ -2,9 +2,8 @@ import React from 'react';
 
 export default function Home() {
   const skills = [
-    'Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Node.js', 
-    'Express.js', 'MongoDB', 'PostgreSQL', 'AWS', 'Azure', 
-    'Cyber Security', 'Cloud Computing'
+    'Python', 'Javat', 'HTML', 'CSS', 'SQL', 'Git & GitHub',
+    'C', 'Cloud Computing'
   ];
 
   return (
@@ -14,9 +13,8 @@ export default function Home() {
         <h1 className="text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight">Vnshika Koshiya</h1>
         <h2 className="text-xl md:text-2xl text-slate-600 mt-4 font-medium">IT Student | Aspiring Software Engineer | Cloud & Cyber Security Expert</h2>
         <p className="mt-6 text-lg text-slate-700 max-w-3xl leading-relaxed">
-          M.Tech in Computer Science and Engineering with over 21 years of professional teaching experience. 
-          Specializing in modern full-stack web development, cloud-native architectures, and database management. 
-          Currently serving at Sarvajanik College of Engineering & Technology.
+          I am a third-year Information Technology student at Sarvajanik College of Engineering & Technology. I am passionate about programming and software development, with 
+          knowledge of C, Python, Java, and HTML. I enjoy learning new technologies, building projects, and developing my skills to become a successful software engineer.
         </p>
       </header>
 
