@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Tushar R. Gohil - Portfolio",
-  description: "Academic and Professional Portfolio",
+  title: "Vanshika Koshiya - Portfolio",
+  description: "Academic Portfolio",
 };
 
 export default function RootLayout({
